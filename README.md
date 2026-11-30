@@ -29,7 +29,7 @@ Alongside software development, I have a strong interest in data analytics and m
 - **DermaView (Private Repository)** | Sole Technical Lead for an early-stage HealthTech startup.
   - Led end-to-end application development from concept through Phase A testing.
   - Designed backend architecture, Firestore data models, authentication, and security rules.
-  - Built all 16 application screens and implemented 10+ core platform features.
+  - Built all 18 application screens and implemented 10+ core platform features.
   - Developed custom Firebase Cloud Functions and custom Dart functionality to extend FlutterFlow.
   - Partner directly with the founder to translate product ideas into scalable technical solutions.
   
