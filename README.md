@@ -1,73 +1,20 @@
-## Hi, I'm Abby
-I'm a software engineer and technical lead with a passion for building products that solve real problems.
+# Hi, I’m Abby
 
-Currently, I'm the sole Technical Lead for an early-stage HealthTech startup, where I work directly with the founder to design, build, and scale a consumer-facing application from concept through Phase A testing. My work spans application architecture, backend development, product strategy, and cloud infrastructure.
+I’m a developer in Austin, TX. I build web apps for workflows I’ve worked with firsthand, from IT onboarding to tracking contract renewals. I studied Cognitive Science with a specialization in Machine Learning and Neural Computation at UC San Diego and minored in Computer Science.
 
-Alongside software development, I have a strong interest in data analytics and machine learning. I enjoy using data to better understand problems, improve decision-making, and build smarter products
+## Projects
 
-## Technologies
-- **Languages**
-  - Python (pandas, numpy, matplotlib, scikit-learn)
-  - SQL
-  - Dart
-- **Development**
-  - FlutterFlow
-  - Firebase
-  - Firestore
-  - Google Cloud Platform
-  - Firebase Cloud Functions
-  - REST APIs
-  - Git & GitHub
-- **Data & Machine Learning**
-  - Pandas
-  - NumPy
-  - scikit-learn
-  - Data Visualization
-  - Exploratory Data Analysis
+- **[IT Onboarding Tracker](https://onboarding-tracker-w1xy.netlify.app/)** — A React and TypeScript app with six role-based checklists, task dependencies, and a dashboard that calculates provisioning deadlines. Open the sample checklist to see how completing one task unlocks the next.
+- **[Suspicious Transaction Analysis](https://github.com/abby-blas/suspicious-transaction-analysis)** — Used Python and SQL to explore how fraud rates vary by transaction amount and how those patterns could inform flagging rules.
+- **[Loan Approval Risk Analysis](https://github.com/abby-blas/loan-approval-risk-analysis)** — Compared logistic regression and random forest models and explored how decision thresholds affect approval rates and misclassification costs.
 
-## Featured Projects
-- **DermaView (Private Repository)** | Sole Technical Lead for an early-stage HealthTech startup.
-  - Led end-to-end application development from concept through Phase A testing.
-  - Designed backend architecture, Firestore data models, authentication, and security rules.
-  - Built all 18 application screens and implemented 10+ core platform features.
-  - Developed custom Firebase Cloud Functions and custom Dart functionality to extend FlutterFlow.
-  - Partner directly with the founder to translate product ideas into scalable technical solutions.
-  
-- **Transaction Risk Analysis** | Analyzed transaction-level data using Python and SQL to identify suspicious activity patterns.
-  - *Highlights*
-    - Data cleaning and preprocessing
-    - Fraud detection workflows
-    - SQL querying
-    - Data visualization
-    - Risk analysis
-  - Repository: github.com/abby-blas/suspicious-transaction-analysis
-  
-- **Loan Risk Modeling** | Developed and evaluated machine learning models to predict loan approval outcomes.
-  - *Highlights*
-    - Classification models
-    - Model evaluation
-    - Threshold optimization
-    - Precision/Recall analysis
-    - Business decision support
-  - Repository: github.com/abby-blas/loan-approval-risk-analysis
+## What I’ve built at work
 
-## Currently Learning
-- React
-- TypeScript
-- System Design
-- Building scalable cloud applications
-  
-<!--
-**abby-blas/abby-blas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- **OpsDesk** — An internal React and TypeScript app used daily by a law firm’s operations team to manage vendors, find contract documents, and track renewal deadlines.
+- **DermaView** — A photo documentation web app built with FlutterFlow, Dart, and Firebase. I built 18 pages and wrote custom code for camera capture, photo comparison, and backend workflows.
 
-Here are some ideas to get you started:
+## Tools I work with
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+React, TypeScript, JavaScript, Python, SQL, Dart, Firebase, and FlutterFlow
+
+[Connect with me on LinkedIn](https://www.linkedin.com/in/abby-blas/)
